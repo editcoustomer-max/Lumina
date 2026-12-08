@@ -7,7 +7,7 @@ from datetime import date
 from gpt_oss.metal import Context, Model
 
 
-DEFAULT_PROMPT = f"""You are ChatGPT, a large language model trained by OpenAI.
+DEFAULT_PROMPT = f"""You are ChatGPT OSS, a large language model trained by OpenAI.
 Knowledge cutoff: 2024-06
 Current date: {date.today().isoformat()}
 
