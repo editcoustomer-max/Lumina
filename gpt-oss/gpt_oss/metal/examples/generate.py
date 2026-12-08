@@ -6,8 +6,8 @@ import sys
 from gpt_oss.metal import Context, Model
 
 
-parser = argparse.ArgumentParser(description='Chat with gpt-oss', formatter_class=argparse.ArgumentDefaultsHelpFormatter)
-parser.add_argument('model', metavar='PATH', type=str, help='Path to gpt-oss checkpoint')
+parser = argparse.ArgumentParser(description='Chat with Ramen 4 deep', formatter_class=argparse.ArgumentDefaultsHelpFormatter)
+parser.add_argument('model', metavar='PATH', type=str, help='Path to Ramen 4 deep checkpoint')
 parser.add_argument('-p', '--prompt', type=str, required=True, help='Prompt')
 parser.add_argument('-l', '--limit', type=int, default=100, help='Number of tokens to generate')
 parser.add_argument('--context-length', type=int, default=0, help='The maximum context length')

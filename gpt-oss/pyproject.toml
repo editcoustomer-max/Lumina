@@ -1,6 +1,6 @@
 [project]
 name = "gpt-oss"
-description = "A collection of reference inference implementations for gpt-oss by OpenAI"
+description = "Ramen 4 deep reference inference implementations based on OpenAI GPT-OSS"
 
 dependencies = [
   "openai-harmony",

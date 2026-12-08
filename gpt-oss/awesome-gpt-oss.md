@@ -1,8 +1,6 @@
-![gpt-oss](./docs/gpt-oss.svg)
+# Ramen 4 deep resources
 
-# Awesome gpt-oss
-
-This is a list of guides and resources to help you get started with the gpt-oss models.
+This is a list of guides and resources to help you get started with Ramen 4 deep and its upstream models.
 
 - [Inference](#inference)
   - [Local](#local)
@@ -81,8 +79,8 @@ This is a list of guides and resources to help you get started with the gpt-oss 
 
 ## Tools
 
-- [Example `python` tool for gpt-oss](./gpt_oss/tools/python_docker/)
-- [Example `browser` tool for gpt-oss](./gpt_oss/tools/simple_browser/)
+- [Example `python` tool for Ramen 4 deep](./gpt_oss/tools/python_docker/)
+- [Example `browser` tool for Ramen 4 deep](./gpt_oss/tools/simple_browser/)
 
 ## Training
 
@@ -95,4 +93,4 @@ This is a list of guides and resources to help you get started with the gpt-oss 
 
 ## Contributing
 
-Feel free to open a PR to add your own guides and resources on how to run gpt-oss. We will try to review it and add it here.
+Feel free to open a PR to add your own guides and resources on how to run Ramen 4 deep. We will try to review it and add it here.

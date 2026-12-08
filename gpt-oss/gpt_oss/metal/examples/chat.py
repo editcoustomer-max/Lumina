@@ -16,8 +16,8 @@ reasoning effort high
 # Valid channels: analysis, final. Channel must be included for every message."""
 
 
-parser = argparse.ArgumentParser(description="Chat with gpt-oss", formatter_class=argparse.ArgumentDefaultsHelpFormatter)
-parser.add_argument("model", metavar="PATH", type=str, help="Path to gpt-oss model in Metal inference format")
+parser = argparse.ArgumentParser(description="Chat with Ramen 4 deep", formatter_class=argparse.ArgumentDefaultsHelpFormatter)
+parser.add_argument("model", metavar="PATH", type=str, help="Path to Ramen 4 deep model in Metal inference format")
 parser.add_argument("--prompt", type=str, default=DEFAULT_PROMPT, help="System prompt")
 parser.add_argument(
     "--context-length", type=int, default=0, help="The maximum context length"

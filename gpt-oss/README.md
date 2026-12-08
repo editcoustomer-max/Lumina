@@ -1,22 +1,22 @@
-<img alt="gpt-oss-120" src="./docs/gpt-oss.svg">
+# Ramen 4 deep
 <p align="center">
-  <a href="https://gpt-oss.com"><strong>Try gpt-oss</strong></a> ·
+  <a href="https://gpt-oss.com"><strong>Try the upstream models</strong></a> ·
   <a href="https://cookbook.openai.com/topic/gpt-oss"><strong>Guides</strong></a> ·
   <a href="https://arxiv.org/abs/2508.10925"><strong>Model card</strong></a> ·
   <a href="https://openai.com/index/introducing-gpt-oss/"><strong>OpenAI blog</strong></a>
 </p>
 <p align="center">
-  <strong>Download <a href="https://huggingface.co/openai/gpt-oss-120b">gpt-oss-120b</a> and <a href="https://huggingface.co/openai/gpt-oss-20b">gpt-oss-20b</a> on Hugging Face</strong>
+  <strong>Download <a href="https://huggingface.co/openai/gpt-oss-120b">120B model</a> and <a href="https://huggingface.co/openai/gpt-oss-20b">20B model</a> on Hugging Face</strong>
 </p>
 
 <br>
 
-Welcome to the gpt-oss series, [OpenAI's open-weight models](https://openai.com/open-models/) designed for powerful reasoning, agentic tasks, and versatile developer use cases.
+Ramen 4 deep is Lumina's name for this reference implementation of GPT-OSS, [OpenAI's open-weight models](https://openai.com/open-models/) designed for powerful reasoning, agentic tasks, and versatile developer use cases.
 
 We're releasing two flavors of these open models:
 
-- `gpt-oss-120b` — for production, general purpose, high reasoning use cases that fit into a single 80GB GPU (like NVIDIA H100 or AMD MI300X) (117B parameters with 5.1B active parameters)
-- `gpt-oss-20b` — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)
+- **Ramen 4 deep 120B** (`gpt-oss-120b`) — for production, general purpose, high reasoning use cases that fit into a single 80GB GPU (like NVIDIA H100 or AMD MI300X) (117B parameters with 5.1B active parameters)
+- **Ramen 4 deep 20B** (`gpt-oss-20b`) — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)
 
 Both models were trained using our [harmony response format][harmony] and should only be used with this format; otherwise, they will not work correctly.
 
@@ -200,7 +200,7 @@ lms get openai/gpt-oss-20b
 lms get openai/gpt-oss-120b
 ```
 
-Check out our [awesome list](./awesome-gpt-oss.md) for a broader collection of gpt-oss resources and inference partners.
+Check out our [awesome list](./awesome-gpt-oss.md) for a broader collection of Ramen 4 deep resources and inference partners.
 
 ## About this repository
 
@@ -399,7 +399,7 @@ options:
 
 ### Codex
 
-We support [codex](https://github.com/openai/codex) as a client for gpt-oss. To run the 20b version, set this to `~/.codex/config.toml`:
+We support [codex](https://github.com/openai/codex) as a client for Ramen 4 deep. To run the 20b version, set this to `~/.codex/config.toml`:
 
 ```
 disable_response_storage = true
@@ -428,7 +428,7 @@ codex -p oss
 > [!WARNING]
 > This implementation is purely for educational purposes and should not be used in production. You should implement your own equivalent of the [`YouComBackend`](gpt_oss/tools/simple_browser/backend.py) or [`ExaBackend`](gpt_oss/tools/simple_browser/backend.py) class with your own browsing environment. Currently we have available `YouComBackend` and `ExaBackend`.
 
-Both gpt-oss models were trained with the capability to browse using the `browser` tool that exposes the following three methods:
+Both upstream models were trained with the capability to browse using the `browser` tool that exposes the following three methods:
 
 - `search` to search for key phrases
 - `open` to open a particular page

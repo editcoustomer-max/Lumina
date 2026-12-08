@@ -1,4 +1,4 @@
-# MCP Servers for gpt-oss reference tools
+# MCP Servers for Ramen 4 deep reference tools
 
 This directory contains MCP servers for the reference tools in the [gpt-oss](https://github.com/openai/gpt-oss) repository.
 You can set up these tools behind MCP servers and use them in your applications.
