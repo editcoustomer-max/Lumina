@@ -4,7 +4,7 @@ A comprehensive educational implementation of a transformer-based language model
 
 ## Ramen 4 deep
 
-[Ramen 4 deep](./gpt-oss/README.md) is the name used in Lumina for the imported reference implementation based on OpenAI’s GPT-OSS models.
+[Ramen 4 deep](./ramen-4-deep/README.md) is the name used in Lumina for the imported reference implementation based on OpenAI’s GPT-OSS models.
 
 ## Features
 
